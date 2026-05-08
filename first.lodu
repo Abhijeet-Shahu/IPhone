@@ -1,0 +1,11 @@
+Namaste 
+
+abe saale pehela(vari){
+    chl ab print kar(vari)
+}
+
+ab sun{
+    bkl jawab = bsdk input daal("input daal bhai: ")
+    pehela(jawab)
+}
+khatm, tata, goodbye
